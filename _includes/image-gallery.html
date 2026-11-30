@@ -1,6 +1,12 @@
-{% assign base_folder = include.base | default: "/assets/images" %}
-{% assign notebook = page.collection | default: "posts" %}
-{% assign image_folder = base_folder | append: "/" | append: notebook | append: include.folder %}
+
+{% if include.base %}
+  {% assign image_folder = include.base | append: include.folder %}
+{% else %}
+  {% assign base_folder = "/assets/images" %}
+  {% assign notebook = page.collection | default: "posts" %}
+  {% assign image_folder = base_folder | append: "/" | append: notebook | append: include.folder %}
+{% endif %}
+
 {% assign images = include.images | split: "," %}
 {% assign image_count = images.size %}
 
