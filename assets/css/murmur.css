@@ -1,4 +1,3 @@
-
 /* =========================================================
    MURMUR / Timeline
    ========================================================= */
@@ -144,22 +143,12 @@
   text-decoration: underline;
 }
 
-/* スマホ */
-
-@media (max-width: 600px) {
-  .murmur-page .murmur-month-heading {
-    font-size: 18px;
-  }
-
-  .murmur-page .murmur-content {
-    font-size: 13px;
-  }
-}
-
 /* =========================================================
-   MURMUR
+   MURMUR / NOTEBOOK
    投稿の長さに合わせてノートを伸ばす
    ========================================================= */
+
+/* ノート全体 */
 
 body.murmur-page {
   display: grid;
@@ -180,17 +169,27 @@ body.murmur-page .notebook {
   align-items: start;
 }
 
+/* 右ページ：1カラム＋中央の境界線 */
+
 body.murmur-page .page-right {
   display: block;
   grid-template-columns: none;
   grid-template-rows: none;
   gap: 0;
 
-  border-left: none;
+  border-left: 1px solid #d7eaf0;
+  box-shadow: inset 7px 0 12px -13px #548da3;
+}
+
+/* 左ページ：中央の境界線と影を消す */
+
+body.murmur-page .page-left {
+  border-right: none;
   box-shadow: none;
 }
 
-/* PC：左ページは画面内に固定 */
+/* PC：左ページを画面内に固定 */
+
 @media (min-width: 768px) {
   body.murmur-page .page-left {
     position: sticky;
@@ -203,6 +202,7 @@ body.murmur-page .page-right {
 }
 
 /* スマホ：左ページの固定を解除 */
+
 @media (max-width: 767px) {
   body.murmur-page .page-left {
     position: relative;
@@ -214,8 +214,17 @@ body.murmur-page .page-right {
 }
 
 /* スマホ：ノート上部の余白 */
+
 @media (max-width: 600px) {
   body.murmur-page {
     padding-top: 20px;
+  }
+
+  .murmur-page .murmur-month-heading {
+    font-size: 18px;
+  }
+
+  .murmur-page .murmur-content {
+    font-size: 13px;
   }
 }
