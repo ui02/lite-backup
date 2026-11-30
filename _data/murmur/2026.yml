@@ -8,7 +8,9 @@
   images:
     - "/assets/images/murmur/2026/06/IMG_20260606_133128-1.jpg"
     - "/assets/images/murmur/2026/06/20260601_235717.jpg"
-
+  tags:
+    - stan
+    
 - date: "2026-05-24"
   text: |
     今日はトゥバのライビュいってきた！
@@ -16,20 +18,26 @@
     ヨンジュンのソロステージ最高にかっこよかったのと、ラストの紫陽花で感動した🥹（客降りえぐすぎた）
   images:
     - "/assets/images/murmur/2026/05/IMG_20260524_214915.jpg"
-
+  tags:
+    - stan
+    
 - date: "2026-05-23"
   text: |
     昨日いつもの店が混んでて、めずらしく隣が空いてたので入ってみた。
     網が置かれていて浜焼くしかなかったよね（大満足）
   images:
     - "/assets/images/murmur/2026/05/IMG_20260523_144337.jpg"
-
+  tags:
+    - 日常
+    
 - date: "2026-03-24"
   text: |
     これはよい
   embeds:
     - "https://x.com/mminttch/status/2035770356292813261"
-
+  tags:
+    - stan
+    
 - date: "2026-03-22"
   text: |
     ｳ~~~~~~~~~ﾝ…私は何故シズニやってないですか?!?!
@@ -40,7 +48,9 @@
   images:
     - "/assets/images/murmur/2026/03/IMG_20260321_235958.jpg"
     - "/assets/images/murmur/2026/03/IMG_20260322_000156.jpg"
-
+  tags:
+    - stan
+    
 - date: "2026-03-21"
   text: |
     3/7は念願のらい〜〜〜ずのライビュで大満足だった！久々に柏行ったけどとても良かったのでまたゆっくり行きたい…
@@ -50,20 +60,26 @@
     - "/assets/images/murmur/2026/03/IMG_20260307_204838.jpg"
     - "/assets/images/murmur/2026/03/IMG_20260307_152147.jpg"
     - "/assets/images/murmur/2026/03/IMG_20260307_161836.jpg"
-
+  tags:
+    - stan
+    
 - date: "2026-03-14"
   text: |
     見るたび欲しくなっちゃうから早く売り切れてくれ〜と思ってたらまだ発売前だった
     と思いながら発売開始後すぐなくなっちゃうのかなーとか気にしている😇
   embeds:
     - "https://x.com/snidel_beauty/status/2018252824979935636"
-
+  tags:
+    - stan
+    
 - date: "2026-03-07"
   text: |
     久々に見たこの文字😭
   images:
     - "/assets/images/murmur/2026/03/Screenshot_2026-03-07-12-58-06-066_com.google.android.gm.jpg"
-
+  tags:
+    - stan
+    
 - date: "2026-02-07"
   text: |
     ぁあああぁあみてきたーーーーー!!! 雪のなか朝イチでみてきた❄
@@ -80,19 +96,25 @@
   images:
     - "/assets/images/murmur/2026/02/IMG_20260203_224218.jpg"
     - "/assets/images/murmur/2026/02/IMG_20260203_224556.jpg"
-
+  tags:
+    - stan
+    
 - date: "2026-01-31"
   text: |
     むり〜〜〜たのしすぎた〜〜〜〜永遠にやっててほしい現実戻りたくない〜〜〜〜〜いやだ〜〜〜〜〜わ〜〜〜〜〜〜〜〜〜〜〜😿😿😿😿😿😿😿😿😿😿😿😿😿😿
   images:
     - "/assets/images/murmur/2026/01/IMG_20260131_165008.jpg"
-
+  tags:
+    - stan
+    
 - date: "2026-01-31"
   text: |
     昨日の残業が効きすぎて渋谷行く元気のこってない…ポップアップ断念した…
     なので今日はゆったりIKEAぶらつきながらSMTライビュだ〜〜〜
     ずっと見たかった子たち沢山見れるから本当たのしみ🥹🥹🥹
-
+  tags:
+    - stan
+    
 - date: "2026-01-29"
   text: |
     兄さんが帰ってきてたので連休とってひたすらゲームしてた！！おみやげに貰ったお菓子可愛い🧸
@@ -101,7 +123,9 @@
     - "/assets/images/murmur/2026/01/IMG_20260127_140917.jpg"
     - "/assets/images/murmur/2026/01/IMG_20260127_140911.jpg"
     - "/assets/images/murmur/2026/01/IMG_20260127_125836.jpg"
-
+  tags:
+    - 日常
+    
 - date: "2026-01-18"
   text: |
     お蕎麦食べて 美術館行って
@@ -126,7 +150,9 @@
     - "/assets/images/murmur/2026/01/134131271313177440_1743_981_1768701079062.jpg"
     - "/assets/images/murmur/2026/01/134131419821270618_1743_981_1768701132255.jpg"
     - "/assets/images/murmur/2026/01/134131421282560713_1743_981_1768701020267.jpg"
-
+  tags:
+    - game
+    
 - date: "2026-01-11"
   text: |
     撮りっぱなしはやめよう'26
@@ -135,7 +161,9 @@
     - "/assets/images/murmur/2026/01/DSCF0233.jpg"
     - "/assets/images/murmur/2026/01/DSCF0313.jpg"
     - "/assets/images/murmur/2026/01/DSCF0310 (1).jpg"
-
+  tags:
+    - camera
+    
 - date: "2026-01-10"
   text: |
     パイナップルティーうま🍍
@@ -145,14 +173,18 @@
     - "/assets/images/murmur/2026/01/IMG_20260110_162447.jpg"
     - "/assets/images/murmur/2026/01/IMG_20260110_161653.jpg"
     - "/assets/images/murmur/2026/01/IMG_20260110_131809.jpg"
-
+  tags:
+    - 日常
+    
 - date: "2026-01-01"
   text: |
     手帳、今年はスケジューリングやトラッキングをA5にして、ちょっと書き物したり旅行計画立てたい時とかの持ち出し用にバイブルを使うことにした！普段は韓国で買ったミニメモを持ち歩く。
     新年、使い道のなかった爆富リッチパピーのステッカーを貼ったので爆富コースに違いない🧧
   images:
     - "/assets/images/murmur/2026/01/IMG_20260101_174606.jpg"
-
+  tags:
+    - journal
+    
 - date: "2026-01-01"
   text: |
     2026も、マイペ〜スに推し活やらゲームやら楽しむ。
@@ -185,7 +217,9 @@
     - "/assets/images/murmur/2026/01/Paper176719256333.png"
     - "/assets/images/murmur/2026/01/Paper176719259435.png"
     - "/assets/images/murmur/2026/01/Paper176719260936.png"
-
+  tags:
+    - game
+    
 - date: "2026-01-01"
   text: |
     あけましておめでとう！
@@ -195,3 +229,5 @@
     - "/assets/images/murmur/2026/01/-ffv6ly.jpg"
     - "/assets/images/murmur/2026/01/IMG_20251231_235441.jpg"
     - "/assets/images/murmur/2026/01/IMG_20251231_210556.jpg"
+  tags:
+    - 日常
