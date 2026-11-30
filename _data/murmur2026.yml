@@ -27,3 +27,21 @@
     気になったポストをメモ。
   embeds:
     - "https://x.com/username/status/1234567890"
+    
+- date: "2026-06-06"
+  text: |
+    AtmosのMVに出てくるチャームにそっくりなやつをセリアで見つけて即買い
+  images:
+    - "/assets/images/murmur/2026/06/photo01.jpg"
+  tags:
+    - SHINee
+    - お買い物
+    - セリア
+
+- date: "2026-06-05"
+  text: |
+    今日はおうちでのんびり。
+    プリンを作ってみた🍮
+  tags:
+    - おうち時間
+    - お菓子作り
