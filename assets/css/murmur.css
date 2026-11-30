@@ -186,8 +186,8 @@ body.murmur-page .page-right {
   grid-template-rows: none;
   gap: 0;
 
-  border-left: 1px solid #d7eaf0;
-  box-shadow: inset 7px 0 12px -13px #548da3;
+  border-left: none;
+  box-shadow: none;
 }
 
 /* PC：左ページは画面内に固定 */
@@ -217,29 +217,5 @@ body.murmur-page .page-right {
 @media (max-width: 600px) {
   body.murmur-page {
     padding-top: 20px;
-  }
-}
-
-/* =========================================================
-   MURMUR：左ページと右ページの境界線
-   ========================================================= */
-
-@media (min-width: 768px) {
-  body.murmur-page .page-left {
-    position: sticky;
-    z-index: 2;
-    border-right: 1px solid #d7eaf0;
-    box-sizing: border-box;
-  }
-
-  body.murmur-page .page-left::after {
-    content: "";
-    position: absolute;
-    top: 0;
-    right: 0;
-    width: 1px;
-    height: 100%;
-    background: #d7eaf0;
-    pointer-events: none;
   }
 }
