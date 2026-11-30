@@ -1,0 +1,29 @@
+- date: "2026-06-06"
+  text: |
+    AtmosのMVに出てくるチャームにそっくりなやつをセリアで見つけて即買い
+  images:
+    - "/assets/images/murmur/2026/06/IMG_20260606_133128-1.jpg"
+    - "/assets/images/murmur/2026/06/20260601_235717.jpg"
+
+- date: "2026-06-05"
+  text: |
+    今日はおうちでのんびり。
+    プリンを作ってみた🍮
+
+- date: "2026-06-04"
+  text: |
+    YouTubeの動画を貼ってみる。
+  videos:
+    - "https://www.youtube.com/watch?v=xxxxxxxx"
+
+- date: "2026-06-03"
+  text: |
+    MP4動画を貼ってみる。
+  videos:
+    - "/assets/videos/murmur/movie01.mp4"
+
+- date: "2026-06-02"
+  text: |
+    気になったポストをメモ。
+  embeds:
+    - "https://x.com/username/status/1234567890"
