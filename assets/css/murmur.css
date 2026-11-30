@@ -16,3 +16,24 @@
   aspect-ratio: 1 / 1;
   object-fit: cover;
 }
+
+/* Murmur：画像枚数に応じて自動分割 */
+.murmur-page .image-gallery.auto {
+  display: grid;
+  grid-template-columns: repeat(var(--image-count), minmax(0, 1fr));
+  gap: 4px;
+  width: 100%;
+}
+
+.murmur-page .image-gallery.auto > a {
+  display: block;
+  min-width: 0;
+  overflow: hidden;
+}
+
+.murmur-page .image-gallery.auto img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 1 / 1;
+  object-fit: cover;
+}
