@@ -155,3 +155,67 @@
     font-size: 13px;
   }
 }
+
+/* =========================================================
+   MURMUR
+   投稿の長さに合わせてノートを伸ばす
+   ========================================================= */
+
+body.murmur-page {
+  display: grid;
+  place-items: start center;
+  min-height: 100vh;
+  padding-top: 34px;
+}
+
+body.murmur-page .notebook-wrap {
+  height: auto;
+  min-height: 0;
+  margin: 0 auto;
+}
+
+body.murmur-page .notebook {
+  height: auto;
+  min-height: 0;
+  align-items: start;
+}
+
+body.murmur-page .page-right {
+  display: block;
+  grid-template-columns: none;
+  grid-template-rows: none;
+  gap: 0;
+
+  border-left: 1px solid #d7eaf0;
+  box-shadow: inset 7px 0 12px -13px #548da3;
+}
+
+/* PC：左ページは画面内に固定 */
+@media (min-width: 768px) {
+  body.murmur-page .page-left {
+    position: sticky;
+    top: 22px;
+    align-self: start;
+    height: calc(100vh - 44px);
+    max-height: calc(100vh - 44px);
+    overflow: visible;
+  }
+}
+
+/* スマホ：左ページの固定を解除 */
+@media (max-width: 767px) {
+  body.murmur-page .page-left {
+    position: relative;
+    top: auto;
+    height: auto;
+    max-height: none;
+    overflow: visible;
+  }
+}
+
+/* スマホ：ノート上部の余白 */
+@media (max-width: 600px) {
+  body.murmur-page {
+    padding-top: 20px;
+  }
+}
