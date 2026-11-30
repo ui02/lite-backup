@@ -20,3 +20,6 @@ collections:
   travelog:
     output: true
     permalink: /travelog/:name/
+  murmur:
+    output: true
+    permalink: /murmur/:name/
