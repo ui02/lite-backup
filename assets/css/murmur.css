@@ -1,0 +1,18 @@
+/* Murmur用：画像枚数に応じて自動分割 */
+.image-gallery.auto {
+  display: grid;
+  grid-template-columns: repeat(var(--image-count), minmax(0, 1fr));
+  gap: 4px;
+}
+
+.image-gallery.auto > a {
+  display: block;
+  min-width: 0;
+}
+
+.image-gallery.auto img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 1 / 1;
+  object-fit: cover;
+}
