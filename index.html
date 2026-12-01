@@ -9,7 +9,7 @@ layout: notebook
   <div class="pc-only"><span class="weather-label">☀ A GOOD DAY TO BE HERE</span></div>
 </div>
 
-<!-- Tumblr: latest 5 posts + each post image -->
+<!-- Tumblr -->
 <section class="tumblr-section">
   <div class="section-heading">
     <span class="heading-mark">✧</span>
@@ -17,7 +17,7 @@ layout: notebook
     <span class="heading-rule"></span>
   </div>
 
-  <!-- Tumblr:本文 -->
+  <!-- Tumblr: texts -->
   <div class="tumblr-posts">
     {% for post in tumblr.posts limit: 5 %}
     <article class="tumblr-post">
@@ -27,9 +27,8 @@ layout: notebook
     {% endfor %}
   </div>
 
-  <!-- Tumblr:画像 -->
+  <!-- Tumblr: images-->
   <div class="tumblr-bottom-row">
-
     <div class="tumblr-post-images">
       {% for post in tumblr.posts limit: 5 %}
       {% if post.image_url %}
@@ -39,34 +38,27 @@ layout: notebook
       {% endif %}
       {% endfor %}
     </div>
-
   </div>
 </section>
 
-
-<!-- Left column: memo + camera -->
+<!-- Left column -->
 <div class="left-feature-column">
-
-  <!-- memo + decoration -->
+  <!-- memo -->
   <div class="memo-wrap2">
     <section class="memo">
       <span class="memo-tape memo-tape-left"></span>
       <span class="memo-tape memo-tape-right"></span>
-
       <div class="memo-content">
-        <span class="heading-mark">✧</span>
         <h2>I'm working on...</h2>
         <ul>
           <li>・ちまちまサイトづくり</li>
           <li>・「Timberborn」プレイ中</li>
         </ul>
       </div>
-
     </section>
     <div class="pc-only">
       <img class="memo-decoration" src="{{ '/assets/images/memo.png' | relative_url }}" alt="">
     </div>
-
   </div>
 
   <!-- Camera: PHOTO GALLERY link
@@ -89,8 +81,9 @@ layout: notebook
 </div>
 
 <div class="pc-only">
-  <!-- Right column: GAME screenshots link
-<section class="game-area">
+
+  <!-- Right column
+  <section class="game-area">
   <a class="game-object"
      href="https://ylpyz.tumblr.com/"
      target="_blank"
@@ -103,11 +96,12 @@ layout: notebook
          src="{{ '/assets/images/game-frame.png' | relative_url }}"
          alt="">
   </a>
-</section>
- -->
+  </section>
+   -->
 
   <div class="right-footer">
     <span></span>
+    <span>Footer 02</span>
   </div>
 
   <!-- ORIGINAL INDEX TABS -->
@@ -132,11 +126,6 @@ layout: notebook
     <a href="https://ylpyz.tumblr.com/">game</a>
     <a href="{{ '/planner/gallery/' | relative_url }}">banner</a>
   </nav>
-
-  <div class="right-footer">
-    <span></span>
-    <span>Footer 02</span>
-  </div>
 
 </div>
 
