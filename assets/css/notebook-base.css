@@ -118,13 +118,20 @@ body.notebook-page a:visited {
 
 /* PCでは非表示 */
 .mobile-only {
-  display: none;
+  display: block;
 }
 
 /* スマホでは表示 */
 @media screen and (max-width: 767px) {
   .mobile-only {
-    display: block;
+    display: none;
+  }
+}
+
+/* スマホではランダム画像エリアを非表示 */
+@media screen and (max-width: 767px) {
+  .random-photo-desktop-only {
+    display: none;
   }
 }
 
