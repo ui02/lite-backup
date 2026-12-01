@@ -2,12 +2,12 @@
 layout: notebook
 ---
 
-  {% assign tumblr = site.data.tumblr %}
+{% assign tumblr = site.data.tumblr %}
 
-        <div class="right-topline">
-          <time class="date-label" id="today-date"></time>
-          <span class="weather-label">☀ A GOOD DAY TO BE HERE</span>
-        </div>
+<div class="right-topline">
+  <time class="date-label" id="today-date"></time>
+  <div class="pc-only"><span class="weather-label">☀ A GOOD DAY TO BE HERE</span></div>
+</div>
 
 <!-- Tumblr: latest 5 posts + each post image -->
 <section class="tumblr-section">
@@ -20,13 +20,10 @@ layout: notebook
   <!-- Tumblr:本文 -->
   <div class="tumblr-posts">
     {% for post in tumblr.posts limit: 5 %}
-      <article class="tumblr-post">
-        <a class="tumblr-post-date"
-           href="{{ post.url }}"
-           target="_blank"
-           rel="noopener noreferrer">{{ post.date }}</a>
-        <div class="tumblr-post-text">{{ post.text | escape }}</div>
-      </article>
+    <article class="tumblr-post">
+      <a class="tumblr-post-date" href="{{ post.url }}" target="_blank" rel="noopener noreferrer">{{ post.date }}</a>
+      <div class="tumblr-post-text">{{ post.text | escape }}</div>
+    </article>
     {% endfor %}
   </div>
 
@@ -35,17 +32,14 @@ layout: notebook
 
     <div class="tumblr-post-images">
       {% for post in tumblr.posts limit: 5 %}
-        {% if post.image_url %}
-          <a class="tumblr-post-image"
-             href="{{ post.url }}"
-             target="_blank"
-             rel="noopener noreferrer">
-            <img src="{{ post.image_url }}" alt="" loading="lazy">
-          </a>
-        {% endif %}
+      {% if post.image_url %}
+      <a class="tumblr-post-image" href="{{ post.url }}" target="_blank" rel="noopener noreferrer">
+        <img src="{{ post.image_url }}" alt="" loading="lazy">
+      </a>
+      {% endif %}
       {% endfor %}
     </div>
-    
+
   </div>
 </section>
 
@@ -70,9 +64,7 @@ layout: notebook
 
     </section>
 
-    <img class="memo-decoration"
-         src="{{ '/assets/images/memo.png' | relative_url }}"
-         alt="">
+    <img class="memo-decoration" src="{{ '/assets/images/memo.png' | relative_url }}" alt="">
   </div>
 
   <!-- Camera: PHOTO GALLERY link
@@ -111,25 +103,49 @@ layout: notebook
 </section>
  -->
 
-        <!-- Banner links -->
-        <nav class="banner-links" aria-label="Banner links">
-          <a href="https://yurilom.tumblr.com/">photo gallery</a>
-          <a href="https://ylpyz.tumblr.com/">game</a>
-          <a href="{{ '/planner/gallery/' | relative_url }}">banner</a>
-        </nav>
+<div class="pc-only">
 
-        <div class="right-footer">
-          <span>Footer 01</span>
-          <span>Footer 02</span>
-        </div>
+  <div class="right-footer">
+    <span></span>
+  </div>
 
-  <!-- Today's date -->
-  <script>
-    const today = new Intl.DateTimeFormat("en-US", {
-      timeZone: "Asia/Tokyo",
-      weekday: "long",
-      month: "long",
-      day: "2-digit"
-    }).format(new Date());
-    document.getElementById("today-date").textContent = today.toUpperCase();
-  </script>
+  <!-- ORIGINAL INDEX TABS -->
+  <nav class="index-tabs" aria-label="Notebook index">
+    <a class="index-tab tab-diary" href="{{ '/' | relative_url }}">
+      HOME <span>00</span>
+    </a>
+    <a class="index-tab tab-diary" href="{{ '/diary/' | relative_url }}">
+      DIARY <span>01</span>
+    </a>
+    <a class="index-tab tab-gallery" href="{{ '/stanlog/' | relative_url }}">
+      STANLOG <span>02</span>
+    </a>
+    <a class="index-tab tab-about" href="{{ '/travelog/' | relative_url }}">
+      TRAVELOG <span>03</span>
+    </a>
+  </nav>
+
+</div>
+
+<!-- Banner links -->
+<nav class="banner-links" aria-label="Banner links">
+  <a href="https://yurilom.tumblr.com/">photo gallery</a>
+  <a href="https://ylpyz.tumblr.com/">game</a>
+  <a href="{{ '/planner/gallery/' | relative_url }}">banner</a>
+</nav>
+
+<div class="right-footer">
+  <span>Footer 01</span>
+  <span>Footer 02</span>
+</div>
+
+<!-- Today's date -->
+<script>
+  const today = new Intl.DateTimeFormat("en-US", {
+    timeZone: "Asia/Tokyo",
+    weekday: "long",
+    month: "long",
+    day: "2-digit"
+  }).format(new Date());
+  document.getElementById("today-date").textContent = today.toUpperCase();
+</script>
