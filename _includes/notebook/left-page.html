@@ -2,17 +2,21 @@
 <section class="page page-left">
 
   <div class="page-kicker">
-    <span></span>
-    <span class="page-number"></span>
+    <span>Page kicker 01</span>
+    <span class="page-number">Page kicker 01(page no.)</span>
   </div>
 
-  <div class="random-photo-area">
-    <div class="random-photo">
-      <img id="random-feature-image" src="" alt="A little moment" class="random-photo-image">
+  <div class="pc-only">
+    {% if page.url == '/' %}
+    <div class="random-photo-area">
+      <div class="random-photo">
+        <img id="random-feature-image" src="" alt="A little moment" class="random-photo-image">
+      </div>
+      <h1 class="site-logo">
+        <a href="{{ '/' | relative_url }}">iolite.</a>
+      </h1>
     </div>
-    <h1 class="site-logo">
-      <a href="{{ '/' | relative_url }}">iolite.</a>
-    </h1>
+    {% endif %}
   </div>
 
   <div class="left-bottom">
@@ -73,25 +77,26 @@
     </nav>
     {% endif %}
 
-<!-- INDEX ONLY -->
-{% if page.url == '/' %}
-<section class="updates left-panel">
-  <div class="updates-heading">
-    <span class="updates-icon">⋆˙⟡</span>
-    <h2 class="updates-title">UPDATES</h2>
-    <span class="updates-subtitle">更新履歴</span>
-  </div>
+    <!-- INDEX ONLY -->
+    {% if page.url == '/' %}
+    <section class="updates left-panel">
+      <div class="updates-heading">
+        <span class="updates-icon">⋆˙⟡</span>
+        <h2 class="updates-title">UPDATES</h2>
+        <span class="updates-subtitle">更新履歴</span>
+      </div>
 
-  <ul class="update-list">
-    {% for update in site.data.updates limit:5 %}
-      <li>
-        <time>{{ update.date }}</time>
-        <span>{{ update.text }}</span>
-      </li>
-    {% endfor %}
-  </ul>
-</section>
+      <ul class="update-list">
+        {% for update in site.data.updates limit:5 %}
+        <li>
+          <time>{{ update.date }}</time>
+          <span>{{ update.text }}</span>
+        </li>
+        {% endfor %}
+      </ul>
+    </section>
 
+    <div class="pc-only">
       <!-- Spotify playlist -->
       <section class="playlist">
         <div class="playlist-heading">
@@ -100,20 +105,16 @@
           <span class="playlist-subtitle"></span>
         </div>
         <div class="spotify-frame">
-          <iframe
-            data-testid="embed-iframe"
-            style="border-radius:12px"
+          <iframe data-testid="embed-iframe" style="border-radius:12px"
             src="https://open.spotify.com/embed/playlist/1ISYOmMR2i22uJVlNA6nmj?utm_source=generator&si=cfb2c596911f41c0"
-            width="100%"
-            height="160"
-            frameBorder="0"
-            allowfullscreen=""
-            allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"
-            loading="lazy">
+            width="100%" height="160" frameBorder="0" allowfullscreen=""
+            allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy">
           </iframe>
         </div>
       </section>
-{% endif %}
+    </div>
+
+    {% endif %}
   </div>
 
   <div class="left-footer">

@@ -26,11 +26,9 @@
   right: -4px;
   width: 7px;
   height: 0%;
-  background: linear-gradient(
-    90deg,
-    rgba(76, 126, 146, .12),
-    transparent
-  );
+  background: linear-gradient(90deg,
+      rgba(76, 126, 146, .12),
+      transparent);
   pointer-events: none;
 }
 
@@ -79,6 +77,14 @@
   min-width: 0;
   height: 220px;
   margin: 0;
+}
+
+/* PCでは全ページで表示 */
+/* スマホではトップページ以外非表示 */
+@media screen and (max-width: 767px) {
+  body:not(.home) .random-photo-area {
+    display: none;
+  }
 }
 
 .random-photo {
@@ -194,11 +200,9 @@
   border: 1px solid #dceef4;
 
   background:
-    linear-gradient(
-      110deg,
+    linear-gradient(110deg,
       rgba(245, 251, 253, .85),
-      rgba(255, 255, 255, .75) 75%
-    ),
+      rgba(255, 255, 255, .75) 75%),
     url("../images/sozai/bg01.jpg");
 
   background-size: cover;
