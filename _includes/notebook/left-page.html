@@ -13,7 +13,7 @@
     </div>
   </div>
 
-  <div class="random-photo-area">
+  <div class="random-photo-area{% unless page.url == '/' %} pc-only{% endunless %}">
     <div class="random-photo">
       <img id="random-feature-image" src="" alt="A little moment" class="random-photo-image">
     </div>
