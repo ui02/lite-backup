@@ -1,11 +1,11 @@
 # =========================================================
-# IOLITE
+# IOLITE (TEST)
 # =========================================================
 
-title: IOLITE
+title: IOLITE (TEST)
 description: My personal website
 url: "https://ui02.github.io"
-baseurl: "/lite"
+baseurl: "/lite-test"
 markdown: kramdown
 timezone: Asia/Tokyo
 permalink: /:categories/:year/:month/:day/:title/
