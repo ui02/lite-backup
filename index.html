@@ -4,7 +4,6 @@ layout: notebook
 
   {% assign tumblr = site.data.tumblr %}
 
-
         <div class="right-topline">
           <time class="date-label" id="today-date"></time>
           <!-- <span class="weather-label">☀ A GOOD DAY TO BE HERE</span> -->
@@ -13,14 +12,12 @@ layout: notebook
 <!-- Tumblr: latest 5 posts + each post image -->
 <section class="tumblr-section">
   <div class="section-heading">
-    <span class="heading-mark">
-      <img src="{{ '/assets/images/icon-cat.png' | relative_url }}" alt="">
-    </span>
+    <span class="heading-mark">✧</span>
     <h2>little thoughts</h2>
     <span class="heading-rule"></span>
   </div>
 
-  <!-- 本文 -->
+  <!-- Tumblr:本文 -->
   <div class="tumblr-posts">
     {% for post in tumblr.posts limit: 5 %}
       <article class="tumblr-post">
@@ -33,7 +30,7 @@ layout: notebook
     {% endfor %}
   </div>
 
-  <!-- 画像 -->
+  <!-- Tumblr:画像 -->
   <div class="tumblr-bottom-row">
 
     <div class="tumblr-post-images">
@@ -63,6 +60,7 @@ layout: notebook
       <span class="memo-tape memo-tape-right"></span>
 
       <div class="memo-content">
+      <span class="heading-mark">✧</span>
         <h2>I'm working on...</h2>
         <ul>
           <li>・ちまちまサイトづくり</li>
@@ -70,7 +68,6 @@ layout: notebook
         </ul>
       </div>
 
-      <span class="memo-flower"></span>
     </section>
 
     <img class="memo-decoration"
@@ -97,7 +94,7 @@ layout: notebook
 
 </div>
 
-<!-- Right column: GAME screenshots link -->
+<!-- Right column: GAME screenshots link
 <section class="game-area">
   <a class="game-object"
      href="https://ylpyz.tumblr.com/"
@@ -112,47 +109,23 @@ layout: notebook
          alt="">
   </a>
 </section>
+ -->
 
-        <!-- Banner links
+        <!-- Banner links -->
         <nav class="banner-links" aria-label="Banner links">
           <a href="{{ '/planner/diary/' | relative_url }}">banner</a>
           <a href="{{ '/planner/favorites/' | relative_url }}">banner</a>
           <a href="{{ '/planner/gallery/' | relative_url }}">banner</a>
         </nav>
-         -->
 
         <div class="right-footer">
-          <span></span>
-          <!-- <span> 02 / 02</span> -->
+          <span>Footer 01</span>
+          <span>Footer 02</span> -->
         </div>
 
-        <!-- Decorative stickers
+        <!-- Decorative stickers -->
         <span class="scrap-sticker sticker-heart">♥</span>
-        <span class="scrap-sticker sticker-flower">✿</span> -->
-
-
-    <!-- ORIGINAL INDEX TABS -->
-    <nav class="index-tabs" aria-label="Notebook index">
-      <a class="index-tab tab-diary" href="{{ '/' | relative_url }}">
-        HOME <span>00</span>
-      </a>
-      <a class="index-tab tab-diary" href="{{ '/diary/' | relative_url }}">
-        DIARY <span>01</span>
-      </a>
-    <!-- 
-      <a class="index-tab tab-faves" href="{{ '/planner/favorites/' | relative_url }}">
-        FAVES <span>02</span>
-      </a>
-      <a class="index-tab tab-gallery" href="{{ '/planner/gallery/' | relative_url }}">
-        GALLERY <span>03</span>
-      </a>
-      <a class="index-tab tab-about" href="{{ '/planner/about/' | relative_url }}">
-        ABOUT <span>04</span>
-      </a>
-     -->
-    </nav>
-
-
+        <span class="scrap-sticker sticker-flower">✿</span>
 
   <!-- Today's date -->
   <script>
