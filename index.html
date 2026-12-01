@@ -63,8 +63,10 @@ layout: notebook
       </div>
 
     </section>
+    <div class="pc-only">
+      <img class="memo-decoration" src="{{ '/assets/images/memo.png' | relative_url }}" alt="">
+    </div>
 
-    <img class="memo-decoration" src="{{ '/assets/images/memo.png' | relative_url }}" alt="">
   </div>
 
   <!-- Camera: PHOTO GALLERY link
@@ -86,7 +88,8 @@ layout: notebook
 
 </div>
 
-<!-- Right column: GAME screenshots link
+<div class="pc-only">
+  <!-- Right column: GAME screenshots link
 <section class="game-area">
   <a class="game-object"
      href="https://ylpyz.tumblr.com/"
@@ -102,8 +105,6 @@ layout: notebook
   </a>
 </section>
  -->
-
-<div class="pc-only">
 
   <div class="right-footer">
     <span></span>
@@ -125,18 +126,18 @@ layout: notebook
     </a>
   </nav>
 
-</div>
+  <!-- Banner links -->
+  <nav class="banner-links" aria-label="Banner links">
+    <a href="https://yurilom.tumblr.com/">photo gallery</a>
+    <a href="https://ylpyz.tumblr.com/">game</a>
+    <a href="{{ '/planner/gallery/' | relative_url }}">banner</a>
+  </nav>
 
-<!-- Banner links -->
-<nav class="banner-links" aria-label="Banner links">
-  <a href="https://yurilom.tumblr.com/">photo gallery</a>
-  <a href="https://ylpyz.tumblr.com/">game</a>
-  <a href="{{ '/planner/gallery/' | relative_url }}">banner</a>
-</nav>
+  <div class="right-footer">
+    <span></span>
+    <span>Footer 02</span>
+  </div>
 
-<div class="right-footer">
-  <span>Footer 01</span>
-  <span>Footer 02</span>
 </div>
 
 <!-- Today's date -->

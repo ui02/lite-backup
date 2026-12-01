@@ -1,22 +1,25 @@
 <!-- LEFT PAGE -->
 <section class="page page-left">
 
-  <div class="page-kicker">
-    <span>Page kicker 01</span>
-    <span class="page-number">Page kicker 01(page no.)</span>
+  <div class="mobile-only">
+    <div class="page-kicker">
+      <span></span>
+      <span class="page-number">
+        {% if page.url == '/' %}<span class="page-number">❤00</span>{% endif %}
+        {% if page.url contains '/diary/' %}<span class="page-number">❤01</span>{% endif %}
+        {% if page.url contains '/stanlog/' %}<span class="page-number">❤02</span>{% endif %}
+        {% if page.url contains '/travelog/' %}<span class="page-number">❤03</span>{% endif %}
+      </span>
+    </div>
   </div>
 
-  <div class="pc-only">
-    {% if page.url == '/' %}
-    <div class="random-photo-area">
-      <div class="random-photo">
-        <img id="random-feature-image" src="" alt="A little moment" class="random-photo-image">
-      </div>
-      <h1 class="site-logo">
-        <a href="{{ '/' | relative_url }}">iolite.</a>
-      </h1>
+  <div class="random-photo-area">
+    <div class="random-photo">
+      <img id="random-feature-image" src="" alt="A little moment" class="random-photo-image">
     </div>
-    {% endif %}
+    <h1 class="site-logo">
+      <a href="{{ '/' | relative_url }}">iolite.</a>
+    </h1>
   </div>
 
   <div class="left-bottom">
@@ -117,12 +120,14 @@
     {% endif %}
   </div>
 
-  <div class="left-footer">
-    {% if page.url == '/' %}<span class="page-number">❤00</span>{% endif %}
-    {% if page.url contains '/diary/' %}<span class="page-number">❤01</span>{% endif %}
-    {% if page.url contains '/stanlog/' %}<span class="page-number">❤02</span>{% endif %}
-    {% if page.url contains '/travelog/' %}<span class="page-number">❤03</span>{% endif %}
-    <span></span>
+  <div class="pc-only">
+    <div class="left-footer">
+      {% if page.url == '/' %}<span class="page-number">❤00</span>{% endif %}
+      {% if page.url contains '/diary/' %}<span class="page-number">❤01</span>{% endif %}
+      {% if page.url contains '/stanlog/' %}<span class="page-number">❤02</span>{% endif %}
+      {% if page.url contains '/travelog/' %}<span class="page-number">❤03</span>{% endif %}
+      <span></span>
+    </div>
   </div>
 
 </section>
