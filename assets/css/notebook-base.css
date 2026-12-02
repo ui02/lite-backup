@@ -104,8 +104,13 @@ body.notebook-page a:visited {
     #fff;
 }
 
-/* スマホでは非表示 */
+/* PCでは非表示 */
 .pc-only {
+  display: none;
+}
+
+/* スマホでは非表示 */
+.mobile-only {
   display: none;
 }
 
@@ -116,22 +121,10 @@ body.notebook-page a:visited {
   }
 }
 
-/* PCでは非表示 */
-.mobile-only {
-  display: block;
-}
-
 /* スマホでは表示 */
 @media screen and (max-width: 767px) {
   .mobile-only {
-    display: none;
-  }
-}
-
-/* スマホではランダム画像エリアを非表示 */
-@media screen and (max-width: 767px) {
-  .random-photo-desktop-only {
-    display: none;
+    display: block;
   }
 }
 
