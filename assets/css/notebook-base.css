@@ -77,7 +77,7 @@ body.notebook-page a:visited {
     0 3px 8px rgba(120, 105, 181, .08);
   isolation: isolate;
 
-  background: url("../images/iolite_lavender_soda_notebook_pc.png") center / 100% 100% no-repeat;
+  background: url("../images/sozai/iolite_lavender_soda_notebook_pc.png") center / 100% 100% no-repeat;
   aspect-ratio: 3 / 2;
   position: relative;
 }
