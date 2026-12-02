@@ -479,22 +479,6 @@ body.diary-post-page .diary-post-page {
   box-sizing: border-box;
 }
 
-/* =========================================================
-   9. LEFT PAGE STICKY
-   PCでは左ページを画面内に固定
-   ========================================================= */
-
-@media (min-width: 768px) {
-  body.diary-post-page .page-left {
-    position: sticky;
-    top: 22px;
-    align-self: start;
-    height: calc(100vh - 44px);
-    max-height: calc(100vh - 44px);
-    overflow: visible;
-  }
-}
-
 
 /* =========================================================
    10. IMAGE LIGHTBOX
@@ -599,24 +583,7 @@ body.diary-post-page .diary-post-page {
    12. RESPONSIVE
    ========================================================= */
 
-@media (max-width: 767px) {
-
-  /* Release left page sticky positioning */
-  body.diary-post-page .page-left {
-    position: relative;
-    top: auto;
-    height: auto;
-    max-height: none;
-    overflow: visible;
-  }
-}
-
 @media (max-width: 600px) {
-
-  /* Notebook spacing */
-  body.diary-post-page {
-    padding-top: 20px;
-  }
 
   /* Article title */
   body.diary-post-page .diary-post-title {
