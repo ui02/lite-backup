@@ -1,6 +1,5 @@
 /* =========================================================
-   IOLITE / DIARY POST
-   Individual article pages
+   DIARY POST
    ========================================================= */
 
 @import url("https://unpkg.com/leaflet@1.9.4/dist/leaflet.css");
@@ -10,16 +9,6 @@
    ========================================================= */
 
 body.diary-post-page .diary-post-page {
-  --baby-blue: #bbe2f1;
-  --blue-deep: #5b9eb8;
-  --blue-ink: #397b96;
-  --blue-pale: #eaf7fb;
-  --paper: #fff;
-  --ink: #526a73;
-  --muted: #91aab2;
-  --line: #dceef4;
-  --shadow: rgba(67, 119, 139, .16);
-
   width: 100%;
   max-width: 780px;
   margin: 0 auto;
@@ -30,14 +19,14 @@ body.diary-post-page .diary-post-page {
 .diary-post-content h2 {
   display: inline;
   background: linear-gradient(transparent 55%,
-      #b9f4f5 55%);
+      var(--purple-light) 55%);
   padding: 0 4px;
   box-decoration-break: clone;
   -webkit-box-decoration-break: clone;
 }
 
 .diary-post-content h3 {
-  border-left: 3px solid #8de8ef;
+  border-left: 3px solid var(--purple-light);
   padding-left: 10px;
 }
 
@@ -45,10 +34,10 @@ body.diary-post-page .diary-post-page {
 .diary-post-content blockquote {
   margin: 1.5em 0;
   padding: 14px 18px;
-  background: #f0fafb;
-  border-left: 3px solid #8de8ef;
+  background: var(--purple-pale);
+  border-left: 3px solid var(--purple-light);
   border-radius: 3px;
-  color: #526a70;
+  color: var(--ink-light);
   font-size: 0.95em;
   line-height: 1.9;
 }
@@ -93,9 +82,9 @@ body.diary-post-page .diary-post-page {
 .diary-post-content .footnotes {
   margin-top: 3em;
   padding-top: 1em;
-  border-top: 1px solid #d8e5e7;
+  border-top: 1px solid var(--purple-light);
   font-size: 0.85em;
-  color: #71858a;
+  color: var(--ink-light);
 }
 
 .diary-post-content sup {
@@ -451,10 +440,8 @@ body.diary-post-page .diary-post-footer-bottom {
 body.diary-post-page .page-right {
   display: grid;
 
-  border-left: 1px solid #d7eaf0;
-  box-shadow: inset 7px 0 12px -13px #548da3;
-
-  min-height: 0;
+  border-left: 1px solid var(--purple-light);
+  box-shadow: inset 7px 0 12px -13px var(--perple) min-height: 0;
   overflow: hidden;
 }
 
@@ -573,7 +560,7 @@ body.diary-post-page .diary-post-page {
   display: flex;
   flex-wrap: wrap;
   gap: 5px 16px;
-  color: #65a4b9;
+  color: var(--ink);
   font-size: 12px;
   letter-spacing: .06em;
 }

@@ -1,0 +1,25 @@
+/* =========================================================
+   COLOR THEME
+   ========================================================= */
+
+:root {
+    /* E. Lavender Soda */
+    --aqua-splash: #85CED1;
+    --purple: #A99BEA;
+    --purple-light: #D4C8F5;
+    --purple-pale: #F5EFFF;
+
+    /* Basic colors */
+    --paper: #fff;
+    --ink: #526a73;
+    --ink-light: #566970;
+    --muted: #91aab2;
+    --line: #dceef4;
+    --shadow: rgba(67, 119, 139, .16);
+
+    /* Existing theme compatibility */
+    --baby-blue: var(--purple-light);
+    --blue-deep: #7869B5;
+    --blue-ink: #397b96;
+    --blue-pale: var(--purple-pale);
+}
