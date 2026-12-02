@@ -445,45 +445,38 @@ body.diary-post-page .diary-post-footer-bottom {
 
 /* =========================================================
    8. NOTEBOOK PAGE
-   個別記事：記事の長さに合わせてノートを伸ばす
+   個別記事：ノートの高さを固定
    ========================================================= */
 
-/* Disable vertical centering */
-body.diary-post-page {
-  display: grid;
-  place-items: start center;
-  min-height: 100vh;
-  padding-top: 34px;
-}
-
-/* Remove notebook height restrictions */
-body.diary-post-page .notebook-wrap {
-  height: auto;
-  min-height: 0;
-  margin: 0 auto;
-}
-
-body.diary-post-page .notebook {
-  height: auto;
-  min-height: 0;
-  align-items: start;
-}
-
-/* Right page: single column */
 body.diary-post-page .page-right {
-  display: block;
-  grid-template-columns: none;
-  grid-template-rows: none;
-  gap: 0;
+  display: grid;
 
   border-left: 1px solid #d7eaf0;
   box-shadow: inset 7px 0 12px -13px #548da3;
+
+  min-height: 0;
+  overflow: hidden;
 }
 
-/* Left page: no center shadow or border */
 body.diary-post-page .page-left {
   border-right: none;
   box-shadow: none;
+}
+
+/* =========================================================
+   DIARY記事ページ：ノート内スクロール
+   ========================================================= */
+
+body.diary-post-page .diary-post-page {
+  grid-column: 1 / -1;
+  grid-row: 1 / 4;
+
+  min-height: 0;
+  overflow-y: auto;
+  overflow-x: hidden;
+
+  padding-right: 10px;
+  box-sizing: border-box;
 }
 
 /* =========================================================
