@@ -1,8 +1,5 @@
 /*
-  IOLITE / Baby Blue Notebook
-  CSS entry point
-  Keep the import order:
-  base → left → right → entries → responsive → diary-post
+  IOLITE / CSS entry point
 */
 
 @import url("notebook-base.css");
