@@ -1,9 +1,4 @@
 /* =========================================================
-   IOLITE / LEFT PAGE
-   ========================================================= */
-
-
-/* =========================================================
    1. LEFT PAGE LAYOUT
    ========================================================= */
 
@@ -77,14 +72,6 @@
   min-width: 0;
   height: 220px;
   margin: 0;
-}
-
-/* PCでは全ページで表示 */
-/* スマホではトップページ以外非表示 */
-@media screen and (max-width: 767px) {
-  body:not(.home) .random-photo-area {
-    display: none;
-  }
 }
 
 .random-photo {
@@ -329,8 +316,6 @@
 
   border: 0;
   border-radius: 8px;
-  background: ;
-  box-shadow: ;
 }
 
 .spotify-frame iframe {
@@ -360,23 +345,7 @@
 
 .left-footer {
   grid-row: 4;
-}
-
-
-/* =========================================================
-   10. RESPONSIVE
-   ========================================================= */
-
-@media (max-width: 760px) {
-  .left-bottom {
-    grid-row: auto;
-    min-height: auto;
-    overflow: visible;
-    padding-right: 0;
-    flex: 0 0 auto;
-  }
-
-  .left-footer {
-    grid-row: auto;
-  }
+  align-self: end;
+  padding-top: 7px;
+  border-top: 1px solid #e7f2f5;
 }

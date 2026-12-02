@@ -139,23 +139,13 @@ body.notebook-page a:visited {
    COMMON HEADING TYPOGRAPHY
    ========================================================= */
 
-.section-heading h2,
-.memo h2 {
+.section-heading h2 {
   margin: 0;
   color: var(--blue-ink);
   font-family: "Pecita", serif;
   font-weight: 700;
   letter-spacing: .08em;
-}
-
-/* 標準サイズ */
-.section-heading h2 {
   font-size: 16px;
-}
-
-/* memoのみ小さめ */
-.memo h2 {
-  font-size: 13px;
 }
 
 /* =========================================================
@@ -191,14 +181,6 @@ body.notebook-page a:visited {
 
 .page-number {
   color: var(--blue-deep);
-}
-
-/* 左ページのフッター */
-.left-footer {
-  grid-row: 5;
-  align-self: end;
-  padding-top: 7px;
-  border-top: 1px solid #e7f2f5;
 }
 
 /* 右ページのヘッダー */
