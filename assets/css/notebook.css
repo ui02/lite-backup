@@ -2,6 +2,7 @@
   IOLITE / CSS entry point
 */
 
+@import url("color-theme.css");
 @import url("notebook-base.css");
 @import url("notebook-left.css");
 @import url("notebook-right.css");
