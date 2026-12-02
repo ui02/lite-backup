@@ -416,19 +416,19 @@
     opacity: .7;
 }
 
-.tab-diary {
+.tab-one {
     background: #d9f0f7;
 }
 
-.tab-faves {
+.tab-two {
     background: #fff;
 }
 
-.tab-gallery {
+.tab-three {
     background: #c5e7f1;
 }
 
-.tab-about {
+.tab-four {
     background: #eaf7fb;
 }
 
