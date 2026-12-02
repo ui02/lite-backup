@@ -64,7 +64,7 @@ body.notebook-page a:visited {
   min-height: 560px;
 }
 
-.notebook {
+/* .notebook {
   display: grid;
   grid-template-columns: 1fr 2fr;
   width: 100%;
@@ -78,6 +78,12 @@ body.notebook-page a:visited {
     0 3px 8px rgba(120, 105, 181, .08);
   position: relative;
   isolation: isolate;
+} */
+
+.notebook {
+  background: url("../images/iolite_lavender_soda_notebook_pc.png") center / 100% 100% no-repeat;
+  aspect-ratio: 3 / 2;
+  position: relative;
 }
 
 .notebook::before {
