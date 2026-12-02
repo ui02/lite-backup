@@ -29,10 +29,8 @@ body.diary-post-page .diary-post-page {
 /* 見出し装飾 */
 .diary-post-content h2 {
   display: inline;
-  background: linear-gradient(
-    transparent 55%,
-    #b9f4f5 55%
-  );
+  background: linear-gradient(transparent 55%,
+      #b9f4f5 55%);
   padding: 0 4px;
   box-decoration-break: clone;
   -webkit-box-decoration-break: clone;
@@ -84,6 +82,7 @@ body.diary-post-page .diary-post-page {
   border-radius: 6px;
   z-index: 0;
 }
+
 @media (max-width: 600px) {
   .diary-post-content .osm-map {
     height: 320px;
@@ -487,12 +486,6 @@ body.diary-post-page .page-left {
   box-shadow: none;
 }
 
-/* Individual article tab position */
-body.diary-post-page .index-tabs {
-  top: 38px;
-}
-
-
 /* =========================================================
    9. LEFT PAGE STICKY
    PCでは左ページを画面内に固定
@@ -614,6 +607,7 @@ body.diary-post-page .index-tabs {
    ========================================================= */
 
 @media (max-width: 767px) {
+
   /* Release left page sticky positioning */
   body.diary-post-page .page-left {
     position: relative;
@@ -625,6 +619,7 @@ body.diary-post-page .index-tabs {
 }
 
 @media (max-width: 600px) {
+
   /* Notebook spacing */
   body.diary-post-page {
     padding-top: 20px;

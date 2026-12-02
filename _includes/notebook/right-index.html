@@ -101,21 +101,8 @@
         <span>Footer 02</span>
     </div>
 
-    <!-- ORIGINAL INDEX TABS -->
-    <nav class="index-tabs" aria-label="Notebook index">
-        <a class="index-tab tab-one" href="{{ '/' | relative_url }}">
-            HOME <span>01</span>
-        </a>
-        <a class="index-tab tab-two" href="{{ '/diary/' | relative_url }}">
-            DIARY <span>02</span>
-        </a>
-        <a class="index-tab tab-three" href="{{ '/stanlog/' | relative_url }}">
-            STANLOG <span>03</span>
-        </a>
-        <a class="index-tab tab-four" href="{{ '/travelog/' | relative_url }}">
-            TRAVELOG <span>04</span>
-        </a>
-    </nav>
+    <!-- INDEX TABS -->
+    {% include notebook/tabs.html active="index" %}
 
     <!-- Banner links -->
     <nav class="banner-links" aria-label="Banner links">
