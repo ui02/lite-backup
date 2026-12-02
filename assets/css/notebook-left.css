@@ -9,9 +9,9 @@
   gap: 12px;
 
   padding-right: 25px;
-  border-right: 1px solid #d7eaf0;
+  border-right: 1px solid var(--theme-line);
   border-radius: 9px 0 0 9px;
-  box-shadow: inset -7px 0 12px -13px #548da3;
+  box-shadow: inset -7px 0 12px -13px var(--purple-light);
 }
 
 .page-left::after {
@@ -22,7 +22,7 @@
   width: 7px;
   height: 0%;
   background: linear-gradient(90deg,
-      rgba(76, 126, 146, .12),
+      rgba(120, 105, 181, .12),
       transparent);
   pointer-events: none;
 }
@@ -51,13 +51,13 @@
 }
 
 .site-logo a {
-  color: #82e3f3;
+  color: var(--aqua);
   text-decoration: none;
   text-shadow: 2px 3px 0 #fff;
 }
 
 .site-logo a:hover {
-  color: #82dce9;
+  color: var(--aqua);
   text-decoration: none;
 }
 
@@ -87,9 +87,9 @@
   overflow: hidden;
 
   border: 7px solid #fff;
-  outline: 1px solid #dceef4;
-  background: #d9f0f7;
-  box-shadow: 0 4px 13px rgba(67, 119, 139, .12);
+  outline: 1px solid var(--theme-line);
+  background: var(--theme-line);
+  box-shadow: 0 4px 13px rgba(120, 105, 181, .12);
 
   transform: rotate(2deg);
 }
@@ -140,7 +140,7 @@
 .updates-title,
 .left-nav-title {
   margin: 0;
-  color: var(--blue-ink);
+  color: var(--purple-deep);
   font-family: "Pecita", serif;
   font-weight: 700;
   letter-spacing: .08em;
@@ -149,13 +149,13 @@
 
 .updates-subtitle,
 .left-nav-subtitle {
-  color: #9cb7c0;
+  color: var(--muted);
   font: italic 12px "Zen Maru Gothic", sans-serif;
 }
 
 .updates-icon,
 .left-nav-icon {
-  color: #78b9cd;
+  color: var(--aqua);
   font-size: 13px;
 }
 
@@ -173,11 +173,11 @@
   margin: 0;
   padding: 14px 17px;
 
-  border: 1px solid #dceef4;
+  border: 1px solid var(--theme-line);
 
   background:
     linear-gradient(110deg,
-      rgba(245, 251, 253, .85),
+      rgba(245, 239, 255, .85),
       rgba(255, 255, 255, .75) 75%),
     url("../images/sozai/bg01.jpg");
 
@@ -185,7 +185,7 @@
   background-position: center;
   background-repeat: no-repeat;
 
-  color: #667f88;
+  color: var(--muted);
   font-family: "Zen Maru Gothic", sans-serif;
   font-size: 12px;
 }
@@ -199,7 +199,7 @@
   width: 55px;
   height: 10px;
 
-  background: rgba(187, 226, 241, .72);
+  background: rgba(169, 155, 234, .45);
   transform: rotate(-2deg);
   pointer-events: none;
 }
@@ -215,7 +215,7 @@
 }
 
 .updates-subtitle {
-  color: #9cb7c0;
+  color: var(--muted);
   font: italic 12px "Zen Maru Gothic", sans-serif;
 }
 
@@ -232,25 +232,26 @@
   gap: 8px;
 
   padding: 5px 0;
-  border-top: 1px dashed #dcecf1;
+  border-top: 1px dashed var(--theme-line);
 
-  color: #667f88;
+  color: var(--ink);
   font-size: 12px;
   line-height: 1.6;
 }
 
 .update-list time {
-  color: #65a4b9;
+  color: var(--muted);
   font-size: 11px;
   font-weight: 700;
   letter-spacing: .08em;
 }
 
 .update-list i {
-  color: #8cc6d7;
+  color: var(--muted);
   font-style: normal;
   text-align: right;
 }
+
 
 /* =========================================================
    LEFT NAVIGATION
@@ -275,15 +276,16 @@
 }
 
 .left-nav a {
-  color: #526d78;
+  color: var(--ink);
   text-decoration: none;
   transition: color .2s ease;
 }
 
 .left-nav a:hover {
-  color: #82cddd;
+  color: var(--purple-deep);
   text-decoration: underline;
 }
+
 
 /* =========================================================
    LEFT FOOTER
@@ -293,5 +295,5 @@
   grid-row: 4;
   align-self: end;
   padding-top: 7px;
-  border-top: 1px solid #e7f2f5;
+  border-top: 1px solid var(--theme-line);
 }

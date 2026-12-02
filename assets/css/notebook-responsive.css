@@ -75,7 +75,7 @@
     flex-direction: column;
     gap: 12px;
     border-right: 0;
-    border-bottom: 1px solid #d7eaf0;
+    border-bottom: 1px solid var(--theme-line);
   }
 
   .page-left::after {
@@ -152,7 +152,7 @@
     padding: 4px;
     flex-direction: row;
     writing-mode: horizontal-tb;
-    border: 1px solid rgba(105, 164, 185, .35);
+    border: 1px solid rgba(169, 155, 234, .45);
     border-radius: 5px;
   }
 

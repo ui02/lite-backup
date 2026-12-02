@@ -8,10 +8,10 @@
     grid-row: 2;
     min-width: 0;
     padding: 14px 17px 11px;
-    border: 1px solid #dceef4;
+    border: 1px solid var(--theme-line);
     background:
         linear-gradient(110deg,
-            rgba(245, 251, 253, .82),
+            rgba(245, 239, 255, .82),
             rgba(255, 255, 255, .72) 75%),
         url("../images/sozai/bg01.jpg");
     background-size: cover;
@@ -27,7 +27,7 @@
     left: 22px;
     width: 55px;
     height: 10px;
-    background: rgba(187, 226, 241, .72);
+    background: rgba(169, 155, 234, .45);
     transform: rotate(-2deg);
 }
 
@@ -61,13 +61,13 @@
 .tumblr-post+.tumblr-post {
     margin-top: 7px;
     padding-top: 0;
-    border-top: 1px dashed #dcecf1;
+    border-top: 1px dashed var(--theme-line);
 }
 
 .tumblr-post-date {
     flex: 0 0 85px;
     margin-top: 0;
-    color: #65a4b9;
+    color: var(--purple-deep);
     font: 700 11px "Zen Maru Gothic", sans-serif;
     letter-spacing: .08em;
     text-decoration: none;
@@ -75,6 +75,7 @@
 }
 
 .tumblr-post-date:hover {
+    color: var(--lavender);
     text-decoration: underline;
 }
 
@@ -90,10 +91,11 @@
     overflow: hidden;
     white-space: nowrap;
     text-overflow: ellipsis;
-    color: #647b83;
+    color: var(--ink);
     font: 13px/1.6 "Zen Maru Gothic", sans-serif;
     overflow-wrap: normal;
 }
+
 
 /* =========================================================
    右ページ：Tumblr画像
@@ -119,7 +121,7 @@
     aspect-ratio: 1 / 1;
     overflow: hidden;
     border-radius: 10px;
-    background: #eaf7fb;
+    background: var(--purple-pale);
 }
 
 .tumblr-post-image img {
@@ -172,10 +174,10 @@
     min-width: 0;
     margin: 0;
     padding: 18px 18px 16px;
-    border: 1px solid #dceef4;
+    border: 1px solid var(--theme-line);
     background:
         linear-gradient(110deg,
-            rgba(245, 251, 253, .82),
+            rgba(245, 239, 255, .82),
             rgba(255, 255, 255, .72) 75%),
         url("../images/sozai/bg01.jpg");
     background-size: cover;
@@ -204,7 +206,7 @@
     left: 22px;
     width: 55px;
     height: 10px;
-    background: rgba(187, 226, 241, .72);
+    background: rgba(169, 155, 234, .45);
     transform: rotate(-2deg);
 }
 
@@ -212,7 +214,7 @@
 .memo h2 {
     margin-bottom: 10px;
     margin: 0;
-    color: var(--blue-ink);
+    color: var(--purple-deep);
     font-family: "Pecita", serif;
     font-size: 16px;
     font-weight: 700;
@@ -228,7 +230,7 @@
 
 .memo li {
     margin: 6px 0;
-    color: #667f88;
+    color: var(--ink);
     font: 13px/1.6 "Zen Maru Gothic", sans-serif;
 }
 
@@ -242,7 +244,7 @@
     position: absolute;
     left: -12px;
     bottom: -18px;
-    color: #8eaefa;
+    color: var(--aqua);
     font-size: 42px;
 }
 
@@ -253,7 +255,7 @@
     max-width: 300px;
     min-width: 0;
     min-height: 180px;
-    margin: 0 30 0 0px;
+    margin: 0 30px 0 0;
 }
 
 .camera-object {
@@ -357,18 +359,21 @@
     min-width: 72px;
     padding: 3px 13px;
     border-radius: 20px;
-    background: linear-gradient(#c6f5fc, #83dce9);
-    color: #315e6d;
+    background: linear-gradient(135deg,
+            var(--aqua),
+            var(--lavender));
+    color: #fff;
     font: 12px "Zen Maru Gothic", sans-serif;
     text-decoration: none;
-    box-shadow: 0 2px 3px rgba(70, 130, 150, .2);
+    box-shadow: 0 2px 3px rgba(120, 105, 181, .2);
 }
 
 .banner-links a:hover {
-    color: #315e6d;
+    color: #fff;
     text-decoration: none;
     transform: translateY(-2px);
 }
+
 
 /* =========================================================
    スマホ表示
@@ -424,6 +429,7 @@
     }
 
 }
+
 
 /* =========================================================
    小さめスマホ
