@@ -88,10 +88,37 @@ body.notebook-page a:visited {
   box-shadow:
     0 22px 55px var(--shadow),
     0 3px 8px rgba(67, 119, 139, .08);
+
+  position: relative;
+  isolation: isolate;
+}
+
+.notebook::before {
+  content: "";
+  position: absolute;
+  inset: -16px;
+  background: #e98ab5;
+  border-radius: 18px;
+  box-shadow: 0 5px 12px rgba(80, 40, 60, .18);
+  z-index: -1;
+}
+
+.notebook-rings {
+  position: absolute;
+  top: 12px;
+  bottom: 12px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 58px;
+  height: calc(100% - 24px);
+  object-fit: fill;
+  z-index: 2;
+  pointer-events: none;
 }
 
 .page {
   position: relative;
+  z-index: 1;
   min-width: 0;
   min-height: 0;
   padding: 25px 27px 21px;

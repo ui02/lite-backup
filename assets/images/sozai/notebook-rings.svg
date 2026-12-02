@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 88 900" width="88" height="900" fill="none">
+  <defs>
+    <linearGradient id="metal" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#7f8992"/>
+      <stop offset="0.16" stop-color="#f8fcff"/>
+      <stop offset="0.38" stop-color="#aeb8c2"/>
+      <stop offset="0.58" stop-color="#ffffff"/>
+      <stop offset="0.82" stop-color="#9aa5af"/>
+      <stop offset="1" stop-color="#66717c"/>
+    </linearGradient>
+    <linearGradient id="shadow" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#56616c" stop-opacity=".48"/>
+      <stop offset=".5" stop-color="#56616c" stop-opacity=".12"/>
+      <stop offset="1" stop-color="#56616c" stop-opacity=".42"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Transparent background; each loop is a separate silver metal ring. -->
+  <g stroke-linecap="round" stroke-linejoin="round">
+    <g id="rings" fill="none">
+      <path d="M8 34 C8 14 22 7 43 7 C64 7 79 15 79 34 C79 53 64 61 43 61 C22 61 8 53 8 34Z" stroke="url(#shadow)" stroke-width="9"/>
+      <path d="M8 34 C8 14 22 7 43 7 C64 7 79 15 79 34 C79 53 64 61 43 61 C22 61 8 53 8 34Z" stroke="url(#metal)" stroke-width="5"/>
+      <path d="M12 31 C14 17 25 12 43 12 C60 12 72 18 75 31" stroke="#ffffff" stroke-opacity=".9" stroke-width="1.7"/>
+      <path d="M12 38 C16 51 27 56 43 56 C59 56 70 50 75 38" stroke="#68737d" stroke-opacity=".45" stroke-width="1.5"/>
+    </g>
+    <use href="#rings" y="72"/>
+    <use href="#rings" y="144"/>
+    <use href="#rings" y="216"/>
+    <use href="#rings" y="288"/>
+    <use href="#rings" y="360"/>
+    <use href="#rings" y="432"/>
+    <use href="#rings" y="504"/>
+    <use href="#rings" y="576"/>
+    <use href="#rings" y="648"/>
+    <use href="#rings" y="720"/>
+    <use href="#rings" y="792"/>
+  </g>
+</svg>
