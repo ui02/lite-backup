@@ -102,10 +102,6 @@
     min-height: 165px;
   }
 
-  .playlist {
-    margin-top: 10px;
-  }
-
   .left-bottom {
     grid-row: auto;
     min-height: auto;

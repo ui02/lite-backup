@@ -1,5 +1,5 @@
 /* =========================================================
-   1. LEFT PAGE LAYOUT
+   LEFT PAGE LAYOUT
    ========================================================= */
 
 .page-left {
@@ -29,7 +29,7 @@
 
 
 /* =========================================================
-   2. SITE LOGO
+   SITE LOGO
    ========================================================= */
 
 .site-logo {
@@ -63,7 +63,7 @@
 
 
 /* =========================================================
-   3. RANDOM PHOTO
+   RANDOM PHOTO
    ========================================================= */
 
 .random-photo-area {
@@ -109,8 +109,7 @@
 
 
 /* =========================================================
-   4. LEFT BOTTOM AREA
-   ナビゲーション・UPDATE・PLAYLIST
+   LEFT BOTTOM AREA
    ========================================================= */
 
 .left-bottom {
@@ -125,28 +124,21 @@
   padding-right: 0px;
 }
 
-/* UPDATE / PLAYLIST：共通エリア内で配置 */
+/* UPDATE */
 .left-bottom .updates {
   grid-row: auto;
   flex: 0 0 auto;
 }
 
-.left-bottom .playlist {
-  grid-row: auto;
-  align-self: stretch;
-  margin-top: 0;
-}
-
 
 /* =========================================================
-   5. LEFT PANEL 共通デザイン
+   LEFT PANEL 共通デザイン
    UPDATE / LEFT NAVIGATION
    ========================================================= */
 
 /* タイトル */
 .updates-title,
-.left-nav-title,
-.playlist-title {
+.left-nav-title {
   margin: 0;
   color: var(--blue-ink);
   font-family: "Pecita", serif;
@@ -156,22 +148,19 @@
 }
 
 .updates-subtitle,
-.left-nav-subtitle,
-.playlist-subtitle {
+.left-nav-subtitle {
   color: #9cb7c0;
   font: italic 12px "Zen Maru Gothic", sans-serif;
 }
 
 .updates-icon,
-.left-nav-icon,
-.playlist-icon {
+.left-nav-icon {
   color: #78b9cd;
   font-size: 13px;
 }
 
 .updates-heading,
-.left-nav-heading,
-.playlist-heading {
+.left-nav-heading {
   display: flex;
   align-items: baseline;
   gap: 8px;
@@ -217,7 +206,7 @@
 
 
 /* =========================================================
-   6. UPDATE
+   UPDATE
    ========================================================= */
 
 .updates {
@@ -264,7 +253,7 @@
 }
 
 /* =========================================================
-   7. LEFT NAVIGATION
+   LEFT NAVIGATION
    ARCHIVE / CATEGORY / TAGS
    ========================================================= */
 
@@ -296,51 +285,8 @@
   text-decoration: underline;
 }
 
-
 /* =========================================================
-   8. PLAYLIST
-   ========================================================= */
-
-.playlist {
-  grid-row: 4;
-  min-width: 0;
-  align-self: end;
-  margin: 0;
-  padding-top: 5px;
-}
-
-/* Spotify */
-.spotify-frame {
-  width: 100%;
-  overflow: hidden;
-
-  border: 0;
-  border-radius: 8px;
-}
-
-.spotify-frame iframe {
-  display: block;
-  width: 100%;
-  border: 0;
-}
-
-/* YouTube */
-.youtube-player {
-  width: 320px;
-  max-width: 100%;
-  aspect-ratio: 16 / 9;
-}
-
-.youtube-player iframe {
-  display: block;
-  width: 100%;
-  height: 100%;
-  border: 0;
-}
-
-
-/* =========================================================
-   9. LEFT FOOTER
+   LEFT FOOTER
    ========================================================= */
 
 .left-footer {
