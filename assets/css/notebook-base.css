@@ -86,13 +86,7 @@ body.notebook-page a:visited {
   min-width: 0;
   min-height: 0;
   padding: 25px 27px 21px;
-  background:
-    repeating-linear-gradient(to bottom,
-      transparent 0,
-      transparent 31px,
-      rgba(212, 200, 245, .35) 32px,
-      transparent 33px),
-    var(--paper);
+  background: transparent;
 }
 
 /* PCでは非表示 */
