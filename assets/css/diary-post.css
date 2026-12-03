@@ -10,7 +10,7 @@
 
 body.diary-post-page .diary-post-page {
   width: 100%;
-  max-width: 800px;
+  max-width: 780px;
   margin: 0 auto;
   padding: 0;
 }
@@ -464,6 +464,7 @@ body.diary-post-page .diary-post-page {
   overflow-y: auto;
   overflow-x: hidden;
 
+  padding-right: 10px;
   box-sizing: border-box;
 }
 
