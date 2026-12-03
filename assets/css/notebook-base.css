@@ -213,7 +213,7 @@ body.notebook-page a:visited {
      横幅・高さのうち、小さい方に合わせて縮小する */
   .notebook-wrap {
     position: relative;
-    width: min(1140px,
+    width: min(1250px,
         calc(100vw - 66px),
         calc((100vh - 44px) * 1.5));
     aspect-ratio: 3 / 2;
