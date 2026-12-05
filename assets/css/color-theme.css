@@ -5,34 +5,25 @@
 :root {
 
     /* Main palette */
-    --aqua-splash: #85CED1;
-    --lavender: #A99BEA;
-    --purple-light: #D4C8F5;
-    --purple-pale: #F5EFFF;
+    --aqua: #85CED1;
+    --lavender: #eaf7fb;
+    --purple-pale: #e6f8ff;
+    --purple-light: #d7eaf0;
 
+   
     /* Supporting colors */
-    --purple-deep: #7869B5;
-    --theme-line: #E6DFF5;
+    --purple-deep: #5b9eb8;
+    --theme-line: #dceef4;
 
     /* Paper & text */
     --paper: #FFFDF7;
     --ink: #526a73;
     --muted: #91aab2;
 
-    /* Shadows
-    --shadow: rgba(120, 105, 181, .12); */
+    /* Shadows */
+    --shadow: rgba(67, 119, 139, .16);
 
     /* Legacy variable aliases */
-    --baby-blue: /* var(--purple-light); */
-    --blue-deep: /* var(--purple-deep); */
-    --blue-ink: /* var(--purple-deep); */
-    --blue-pale: /* var(--purple-pale); */
-    --line: /* var(--theme-line); */
-
-    --baby-blue: #bbe2f1;
-    --blue-deep: #5b9eb8;
     --blue-ink: #397b96;
-    --blue-pale: #eaf7fb;
-    --line: #dceef4;
-    --shadow: rgba(67, 119, 139, .16);
+
 }
