@@ -10,7 +10,7 @@
     --purple-pale: #e6f8ff;
     --purple-light: #d7eaf0;
 
-   
+
     /* Supporting colors */
     --purple-deep: #5b9eb8;
     --theme-line: #dceef4;
@@ -25,5 +25,7 @@
 
     /* Legacy variable aliases */
     --blue-ink: #397b96;
+
+    --memo-bg: rgba(245, 251, 253, .82);
 
 }

@@ -178,7 +178,7 @@
 
   background:
     linear-gradient(110deg,
-      rgba(245, 239, 255, .85),
+      var(--memo-bg),
       rgba(255, 255, 255, .75) 75%),
     url("../images/sozai/bg01.jpg");
 
