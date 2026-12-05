@@ -5,18 +5,18 @@
 :root {
 
     /* Main palette */
-    --aqua: #85CED1;
-    --lavender: #eaf7fb;
-    --purple-pale: #e6f8ff;
-    --purple-light: #d7eaf0;
+    --theme-color: #85CED1;
+    --theme-color-sub: #95eaed;
 
-    /* Supporting colors */
-    --purple-deep: #5b9eb8;
+    --pale: #e6f8ff;
+    --light: #d7eaf0;
+    --deep: #5b9eb8;
 
     --memo-bg: rgba(245, 251, 253, .82);
     --maskingtape: rgba(226, 218, 178, .65);
 
     /* border line */
+
     --tab-line: #dceef4;
     --theme-line: #dceef4;
     --notebook-outline: #dceef4;

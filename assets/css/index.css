@@ -67,7 +67,7 @@
 .tumblr-post-date {
     flex: 0 0 85px;
     margin-top: 0;
-    color: var(--purple-deep);
+    color: var(--deep);
     font: 700 11px "Zen Maru Gothic", sans-serif;
     letter-spacing: .08em;
     text-decoration: none;
@@ -75,7 +75,7 @@
 }
 
 .tumblr-post-date:hover {
-    color: var(--lavender);
+    color: var(--pale);
     text-decoration: underline;
 }
 
@@ -121,7 +121,7 @@
     aspect-ratio: 1 / 1;
     overflow: hidden;
     border-radius: 10px;
-    background: var(--purple-pale);
+    background: var(--pale);
 }
 
 .tumblr-post-image img {
@@ -214,7 +214,7 @@
 .memo h2 {
     margin-bottom: 10px;
     margin: 0;
-    color: var(--purple-deep);
+    color: var(--deep);
     font-family: "Pecita", serif;
     font-size: 16px;
     font-weight: 700;
@@ -244,7 +244,7 @@
     position: absolute;
     left: -12px;
     bottom: -18px;
-    color: var(--aqua);
+    color: var(--theme-color);
     font-size: 42px;
 }
 
@@ -360,88 +360,88 @@
     padding: 3px 13px;
     border-radius: 20px;
     background: linear-gradient(135deg,
-            var(--aqua),
-            var(--lavender));
-    color: #fff;
-    font: 12px "Zen Maru Gothic", sans-serif;
-    text-decoration: none;
-    box-shadow: 0 2px 3px var(--box-shadow-02);
-}
+            var(--theme-color),
+            var(--theme-color-sub);
+            color: #fff;
+            font: 12px "Zen Maru Gothic", sans-serif;
+            text-decoration: none;
+            box-shadow: 0 2px 3px var(--box-shadow-02);
+    }
 
-.banner-links a:hover {
-    color: #fff;
-    text-decoration: none;
-    transform: translateY(-2px);
-}
+    .banner-links a:hover {
+        color: #fff;
+        text-decoration: none;
+        transform: translateY(-2px);
+    }
 
 
-/* =========================================================
+    /* =========================================================
    スマホ表示
    ========================================================= */
 
-@media (max-width: 760px) {
+    @media (max-width: 760px) {
 
-    .tumblr-section {
-        grid-column: 1;
-        grid-row: 2;
+        .tumblr-section {
+            grid-column: 1;
+            grid-row: 2;
+        }
+
+        /* Tumblr画像とTODOを縦並びにする */
+        .tumblr-bottom-row {
+            grid-template-columns: minmax(0, 1fr);
+            gap: 18px;
+        }
+
+        .todo-wrap {
+            grid-column: 1;
+            margin-top: 20px;
+        }
+
+        .todo-note {
+            width: 90%;
+            margin: 0 auto;
+        }
+
+        .todo-decoration {
+            top: -30px;
+            right: 0;
+            width: 100px;
+        }
+
+        .camera-area {
+            grid-row: 4;
+            min-height: 220px;
+            grid-column: 1;
+        }
+
+        .game-area {
+            grid-row: 5;
+            width: 210px;
+            height: 275px;
+            margin: -10px -15px 0 0;
+            grid-column: 1;
+        }
+
+        .banner-links {
+            grid-row: 6;
+            justify-content: center;
+            grid-column: 1;
+        }
+
     }
 
-    /* Tumblr画像とTODOを縦並びにする */
-    .tumblr-bottom-row {
-        grid-template-columns: minmax(0, 1fr);
-        gap: 18px;
-    }
 
-    .todo-wrap {
-        grid-column: 1;
-        margin-top: 20px;
-    }
-
-    .todo-note {
-        width: 90%;
-        margin: 0 auto;
-    }
-
-    .todo-decoration {
-        top: -30px;
-        right: 0;
-        width: 100px;
-    }
-
-    .camera-area {
-        grid-row: 4;
-        min-height: 220px;
-        grid-column: 1;
-    }
-
-    .game-area {
-        grid-row: 5;
-        width: 210px;
-        height: 275px;
-        margin: -10px -15px 0 0;
-        grid-column: 1;
-    }
-
-    .banner-links {
-        grid-row: 6;
-        justify-content: center;
-        grid-column: 1;
-    }
-
-}
-
-
-/* =========================================================
+    /* =========================================================
    小さめスマホ
    ========================================================= */
 
-@media (max-width: 420px) {
-    .tumblr-posts {
-        gap: 6px;
-    }
+    @media (max-width: 420px) {
+        .tumblr-posts {
+            gap: 6px;
+        }
 
-    .tumblr-post-text {
-        font-size: 9px;
-    }
+        .tumblr-post-text {
+            font-size: 9px;
+        }
 
-}
+    }

@@ -19,14 +19,14 @@ body.diary-post-page .diary-post-page {
 .diary-post-content h2 {
   display: inline;
   background: linear-gradient(transparent 55%,
-      var(--purple-light) 55%);
+      var(--light) 55%);
   padding: 0 4px;
   box-decoration-break: clone;
   -webkit-box-decoration-break: clone;
 }
 
 .diary-post-content h3 {
-  border-left: 3px solid var(--aqua);
+  border-left: 3px solid var(--theme-color);
   padding-left: 10px;
 }
 
@@ -34,8 +34,8 @@ body.diary-post-page .diary-post-page {
 .diary-post-content blockquote {
   margin: 1.5em 0;
   padding: 14px 18px;
-  background: var(--purple-pale);
-  border-left: 3px solid var(--aqua);
+  background: var(--pale);
+  border-left: 3px solid var(--theme-color);
   border-radius: 3px;
   color: var(--ink);
   font-size: 0.95em;
@@ -82,7 +82,7 @@ body.diary-post-page .diary-post-page {
 .diary-post-content .footnotes {
   margin-top: 3em;
   padding-top: 1em;
-  border-top: 1px solid var(--purple-light);
+  border-top: 1px solid var(--light);
   font-size: 0.85em;
   color: var(--muted);
 }
@@ -135,7 +135,7 @@ body.diary-post-page .diary-post-title {
   box-sizing: border-box;
 
   color: var(--ink);
-  background: var(--paper);
+  background: #fff;
   border: 1px solid var(--line);
   border-radius: 4px;
   box-shadow: 2px 3px 0 var(--box-shadow-12);
@@ -175,7 +175,7 @@ body.diary-post-page .diary-post-meta {
 body.diary-post-page .diary-post-meta time {
   display: inline-block;
   padding: 6px 22px;
-  background: var(--paper);
+  background: #fff;
   border: 1px solid var(--line);
   border-radius: 20px;
 }
@@ -192,8 +192,8 @@ body.diary-post-page .diary-post-categories span,
 body.diary-post-page .diary-post-tags span {
   display: inline-block;
   padding: 5px 11px;
-  color: var(--purple-deep);
-  background: var(--purple-pale);
+  color: var(--deep);
+  background: var(--pale);
   border: 1px solid var(--line);
   border-radius: 3px;
   font-size: 12px;
@@ -220,8 +220,8 @@ body.diary-post-page .diary-post-content p {
 }
 
 body.diary-post-page .diary-post-content a {
-  color: var(--purple-deep);
-  text-decoration-color: var(--aqua);
+  color: var(--deep);
+  text-decoration-color: var(--theme-color);
   text-underline-offset: 3px;
 }
 
@@ -245,7 +245,7 @@ body.diary-post-page .diary-post-content .image-gallery {
 /* Single image gallery */
 body.diary-post-page .diary-post-content .image-gallery:not(.half):not(.third):not(.masonry) {
   padding: 10px;
-  background: var(--paper);
+  background: #fff;
   border: 1px solid var(--line);
   box-shadow: 2px 3px 8px var(--box-shadow-08);
 }
@@ -289,7 +289,7 @@ body.diary-post-page .diary-post-content .image-gallery.third a,
 body.diary-post-page .diary-post-content .image-gallery.masonry a {
   box-sizing: border-box;
   padding: 10px;
-  background: var(--paper);
+  background: #fff;
   border: 1px solid var(--line);
   border-radius: 3px;
   box-shadow: 2px 3px 8px var(--box-shadow-08);
@@ -359,7 +359,7 @@ body.diary-post-page .diary-post-navigation a {
   padding: 8px 13px;
 
   color: var(--muted);
-  background: var(--paper);
+  background: #fff;
   border: 1px solid var(--line);
   border-radius: 20px;
 
@@ -371,16 +371,16 @@ body.diary-post-page .diary-post-navigation a {
 }
 
 body.diary-post-page .diary-post-navigation a:hover {
-  color: var(--purple-deep);
-  background: var(--purple-pale);
-  border-color: var(--purple-light);
+  color: var(--deep);
+  background: var(--pale);
+  border-color: var(--light);
 }
 
 .back-to-top {
   display: block;
   width: fit-content;
   margin: 30px auto 10px;
-  color: var(--purple-deep);
+  color: var(--deep);
   font-size: 11px;
   text-decoration: none;
   letter-spacing: .1em;
@@ -420,7 +420,7 @@ body.diary-post-page .diary-post-footer-top span {
 }
 
 body.diary-post-page .diary-post-footer-top span:last-child {
-  color: var(--purple-deep);
+  color: var(--deep);
   font-weight: 700;
 }
 
@@ -440,7 +440,7 @@ body.diary-post-page .diary-post-footer-bottom {
 body.diary-post-page .page-right {
   display: grid;
 
-  border-left: 1px solid var(--purple-light);
+  border-left: 1px solid var(--light);
   box-shadow: inset 7px 0 12px -13px var(--box-shadow-18);
 
   min-height: 0;
@@ -562,7 +562,7 @@ body.diary-post-page .diary-post-page {
   display: flex;
   flex-wrap: wrap;
   gap: 5px 16px;
-  color: var(--purple-deep);
+  color: var(--deep);
   font-size: 12px;
   letter-spacing: .06em;
 }

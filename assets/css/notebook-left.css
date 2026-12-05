@@ -11,7 +11,7 @@
   padding-right: 25px;
   border-right: 1px solid var(--theme-line);
   border-radius: 9px 0 0 9px;
-  box-shadow: inset -7px 0 12px -13px var(--purple-light);
+  box-shadow: inset -7px 0 12px -13px var(--light);
   z-index: 1;
 }
 
@@ -52,16 +52,20 @@
 }
 
 .site-logo a {
-  color: var(--aqua);
+  color: var(--theme-color);
   text-decoration: none;
   text-shadow: 2px 3px 0 #fff;
 }
 
 .site-logo a:hover {
-  color: var(--aqua);
+  color: var(--theme-color);
   text-decoration: none;
 }
 
+.site-logo a {
+  color: #A99BEA;
+  text-decoration: none;
+}
 
 /* =========================================================
    RANDOM PHOTO
@@ -141,7 +145,7 @@
 .updates-title,
 .left-nav-title {
   margin: 0;
-  color: var(--purple-deep);
+  color: var(--deep);
   font-family: "Pecita", serif;
   font-weight: 700;
   letter-spacing: .08em;
@@ -156,7 +160,7 @@
 
 .updates-icon,
 .left-nav-icon {
-  color: var(--aqua);
+  color: var(--theme-color);
   font-size: 13px;
 }
 
@@ -283,7 +287,7 @@
 }
 
 .left-nav a:hover {
-  color: var(--purple-deep);
+  color: var(--deep);
   text-decoration: underline;
 }
 

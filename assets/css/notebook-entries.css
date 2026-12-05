@@ -61,7 +61,7 @@
 
 /* 日付 */
 .diary-entry-date {
-  color: var(--purple-deep);
+  color: var(--deep);
   font: 700 13px "Zen Maru Gothic", sans-serif;
   letter-spacing: .08em;
 }
@@ -79,7 +79,7 @@
 
 /* ホバー */
 .diary-entry:hover .diary-entry-title {
-  color: var(--purple-deep);
+  color: var(--deep);
 }
 
 
