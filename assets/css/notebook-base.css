@@ -74,11 +74,11 @@ body.notebook-page a:visited {
       var(--aqua) 0%,
       var(--lavender) 55%,
       var(--purple-light) 100%);
-  border: 1px solid rgba(169, 155, 234, .35);
+  border: 1px solid var(--notebook-outline);
   border-radius: 9px 13px 13px 9px;
   box-shadow:
     0 22px 55px var(--shadow),
-    0 3px 8px rgba(120, 105, 181, .08);
+    0 3px 8px var(--box-shadow-08);
   position: relative;
 }
 
@@ -105,7 +105,7 @@ body.notebook-page a:visited {
     repeating-linear-gradient(to bottom,
       transparent 0,
       transparent 31px,
-      rgba(187, 226, 241, .20) 32px,
+      var(--notebook-line) 32px,
       transparent 33px),
     var(--paper);
 }

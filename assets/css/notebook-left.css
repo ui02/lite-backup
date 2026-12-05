@@ -23,7 +23,7 @@
   width: 7px;
   height: 0%;
   background: linear-gradient(90deg,
-      rgba(120, 105, 181, .12),
+      var(--box-shadow-12);
       transparent);
   pointer-events: none;
 }
@@ -90,7 +90,7 @@
   border: 7px solid #fff;
   outline: 1px solid var(--theme-line);
   background: var(--theme-line);
-  box-shadow: 0 4px 13px rgba(120, 105, 181, .12);
+  box-shadow: 0 4px 13px var(--box-shadow-12);
 
   transform: rotate(2deg);
 }
@@ -200,7 +200,7 @@
   width: 55px;
   height: 10px;
 
-  background: rgba(169, 155, 234, .45);
+  background: var(--maskingtape);
   transform: rotate(-2deg);
   pointer-events: none;
 }

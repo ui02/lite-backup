@@ -27,5 +27,14 @@
     --blue-ink: #397b96;
 
     --memo-bg: rgba(245, 251, 253, .82);
+    --maskingtape: rgba(226, 218, 178, .65);
 
+    --tab-line: rgba(169, 155, 234, .45);
+    --notebook-line: rgba(187, 226, 241, .20);
+    --notebook-outline: rgba(169, 155, 234, .35);
+
+    --box-shadow-18: rgba(120, 105, 181, .18);
+    --box-shadow-12: rgba(120, 105, 181, .12);
+    --box-shadow-08: rgba(120, 105, 181, .08);
+    --box-shadow-02: rgba(120, 105, 181, .02);
 }

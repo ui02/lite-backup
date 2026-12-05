@@ -152,7 +152,7 @@
     padding: 4px;
     flex-direction: row;
     writing-mode: horizontal-tb;
-    border: 1px solid rgba(169, 155, 234, .45);
+    border: 1px solid var(--tab-line);
     border-radius: 5px;
   }
 

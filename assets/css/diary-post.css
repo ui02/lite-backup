@@ -138,7 +138,7 @@ body.diary-post-page .diary-post-title {
   background: var(--paper);
   border: 1px solid var(--line);
   border-radius: 4px;
-  box-shadow: 2px 3px 0 rgba(120, 105, 181, .12);
+  box-shadow: 2px 3px 0 var(--box-shadow-12);
 
   font-size: 1.6rem;
   line-height: 1.5;
@@ -152,7 +152,7 @@ body.diary-post-page .diary-post-title::before {
   left: 22px;
   width: 62px;
   height: 17px;
-  background: rgba(226, 218, 178, .65);
+  background: var(--maskingtape);
   transform: rotate(-4deg);
   pointer-events: none;
 }
@@ -247,7 +247,7 @@ body.diary-post-page .diary-post-content .image-gallery:not(.half):not(.third):n
   padding: 10px;
   background: var(--paper);
   border: 1px solid var(--line);
-  box-shadow: 2px 3px 8px rgba(120, 105, 181, .08);
+  box-shadow: 2px 3px 8px var(--box-shadow-08);
 }
 
 /* Grid galleries */
@@ -292,7 +292,7 @@ body.diary-post-page .diary-post-content .image-gallery.masonry a {
   background: var(--paper);
   border: 1px solid var(--line);
   border-radius: 3px;
-  box-shadow: 2px 3px 8px rgba(120, 105, 181, .08);
+  box-shadow: 2px 3px 8px var(--box-shadow-08);
 }
 
 /* Gallery images */
@@ -441,7 +441,7 @@ body.diary-post-page .page-right {
   display: grid;
 
   border-left: 1px solid var(--purple-light);
-  box-shadow: inset 7px 0 12px -13px rgba(120, 105, 181, .18);
+  box-shadow: inset 7px 0 12px -13px var(--box-shadow-18);
 
   min-height: 0;
   overflow: hidden;

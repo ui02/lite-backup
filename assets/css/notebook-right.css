@@ -39,10 +39,10 @@
   padding: 6px 3px 6px 7px;
   color: var(--purple-deep);
   text-decoration: none;
-  border: 1px solid rgba(169, 155, 234, .45);
+  border: 1px solid var(--tab-line);
   border-left: 0;
   border-radius: 0 6px 6px 0;
-  box-shadow: 3px 3px 7px rgba(120, 105, 181, .09);
+  box-shadow: 3px 3px 7px var(--box-shadow-08);
   writing-mode: vertical-rl;
   font-size: 9px;
   font-weight: 700;
