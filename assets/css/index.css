@@ -61,7 +61,7 @@
 .tumblr-post+.tumblr-post {
     margin-top: 7px;
     padding-top: 0;
-    border-top: 1px dashed var(--theme-line);
+    border-top: 0px dashed var(--theme-line);
 }
 
 .tumblr-post-date {
